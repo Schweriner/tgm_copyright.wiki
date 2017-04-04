@@ -37,6 +37,7 @@ It'll show the title (or name) of each picture with it's copyright-text and link
 You can provide your own templates for the output by changing the constants.
 
 To change the copyright text below images (if enabled), just change the following line to your imaginations:
+
 `tt_content.image.20.rendering.singleNoCaption.singleStdWrap.append.dataWrap = <p class="copyright">© |</p>`
 
 
