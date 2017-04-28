@@ -26,7 +26,7 @@ It'll show the title (or name) of each picture with it's copyright-text and link
 
 Since version 1.0.0 you can configure the extension to display and link copyright-images in list plugin and the sitemap correctly. **Extension records must be configured under** `plugin.tx_tgmcopyright_main.settings.extensiontables.database_table_name_of_extension_record` (example: tx_news_domain_model_news)
 
-For examples, [see the example configurations in setup.txt.](https://github.com/teamgeist/tgm_copyright/blob/master/Configuration/TypoScript/setup.txt#L27)
+For examples, [see the example configurations in setup.txt.](https://github.com/teamgeist/tgm_copyright/blob/master/Configuration/TypoScript/setup.txt#L27) . There you can also find an example for using detailPid as cObject for quering a relation to sys_category which may be holding the desired detailPid.
 
 For each table you have two configuration options:
 
