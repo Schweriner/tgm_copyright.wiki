@@ -41,6 +41,8 @@ To change the copyright text below images (if enabled), just change the followin
 
 `tt_content.image.20.rendering.singleNoCaption.singleStdWrap.append.dataWrap = <p class="copyright">© |</p>`
 
+In FLUID Templates you can access the copyright of images using {fileReference.copyright} or {fileReference.originalResource.properties.copyright}
+
 
 
 ### Google Image Sitemap XML:
@@ -51,11 +53,9 @@ You can disable the sitemap-feature in the constant editor.
 
 
 ### Issues and ToDo'S:
-* Display of image copyrights in the frontend is for "css_styled_content" only. "fluid_styled_content"-support will be added soon.
 * Adds an extension setting to make the copyright field required.
 * The extension won't display pictures from workspaces in the list-plugin.
 * When upgrading from older versions, you probably have to clear the cache in the "InstallTool" to enable the image sitemap page.
-* Feature to include other records, e. g. frome extensions like "news".
 
 
 
