@@ -35,7 +35,7 @@ For each table you have two configuration options:
 * "**linkParam**" (string) OPTIONAL!
   * Optional additionalParams for detail views of extensions. Leave empty if you don't need additional linkParams for records detailview. The parameter string must end with "=" - after this the UID of the current record will be added automatically. Example: _&tx_news_pi1[controller]=News&tx_news_pi1[news]=_
 
-
+If you update from older versions than 1.0.0, you may check out the new Copyright/List.html template to checkout the proper templating in order to create links to different pageUids and detailpages.
 
 ### TypoScript constants:
 * "_plugin.tx_tgmcopyright_main.settings.rootlines_"
@@ -55,8 +55,6 @@ To change the copyright text below images (if enabled), just change the followin
 `tt_content.image.20.rendering.singleNoCaption.singleStdWrap.append.dataWrap = <p class="copyright">© |</p>`
 
 In FLUID Templates you can access the copyright of images using {fileReference.copyright} or {fileReference.originalResource.properties.copyright}
-
-
 
 ### Google Image Sitemap XML:
 By default, the extension will create an Image Sitemap on "yourdomain.tld/?type=1458065166". It contains all images (including files without a copyright) used on the given rootlines. For now, only images with relations to the tables "pages" and "tt_content" are represent in the sitemap. A feature to include also other records, e. g. from extensions like "news", is planned.
