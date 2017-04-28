@@ -22,6 +22,19 @@ With this extension, you can add every copyright as a list into your imprint. Si
 
 It'll show the title (or name) of each picture with it's copyright-text and links it to the page where it's used (based on Extbase and Fluid).
 
+### Configuration for other extensions like "news"
+
+Since version 1.0.0 you can configure the extension to display and link copyright-images in list plugin and the sitemap correctly. Extension records must be configured under `plugin.tx_tgmcopyright_main.settings.extensiontables.database_table_name_of_extension_record` (example: tx_news_domain_model_news)
+
+For examples, [see the example configurations in setup.txt.](https://github.com/teamgeist/tgm_copyright/blob/master/Configuration/TypoScript/setup.txt#L27)
+
+For each table you have two configuration options:
+
+* "**detailPid**" (string / stdWrap) REQUIRED!
+  * A comma seperated list of pageIds. This option must be set - otherwise fileReferences of the records won't be displayed by the extension. For each resulting detailPid a link can be generated in the FLUID Template
+* "**linkParam**" (string) OPTIONAL!
+  * Optional additionalParams for detail views of extensions. Leave empty if you don't need additional linkParams for records detailview. The parameter string must end with "=" - after this the UID of the current record will be added automatically. Example: _&tx_news_pi1[controller]=News&tx_news_pi1[news]=_
+
 
 
 ### TypoScript constants:
