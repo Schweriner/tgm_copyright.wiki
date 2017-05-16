@@ -54,7 +54,7 @@ To change the copyright text below images (if enabled), just change the followin
 
 `tt_content.image.20.rendering.singleNoCaption.singleStdWrap.append.dataWrap = <p class="copyright">© |</p>`
 
-In FLUID Templates you can access the copyright of images using {fileReference.properties.copyright} or {fileReference.originalResource.properties.copyright}
+**In FLUID Templates you can access the copyright of images using {fileReference.properties.copyright} or {fileReference.originalResource.properties.copyright}**
 
 ### Google Image Sitemap XML:
 By default, the extension will create an Image Sitemap on "yourdomain.tld/?type=1458065166". It contains all images (including files without a copyright) used on the given rootlines. Images with relations to the tables "pages" and "tt_content" are represent in the sitemap by default. For other extensions, please see the configuration for other extensions above.
