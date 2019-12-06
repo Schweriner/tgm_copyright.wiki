@@ -61,10 +61,13 @@ By default, the extension will create an Image Sitemap on "yourdomain.tld/?type=
 
 You can disable the sitemap-feature in the constant editor.
 
+### Make the Copyright Field Required for Editors
+
+Since **Version 2.0.0** you can enable this function in the Extension-Settings (TYPO3 Settings Module for Extension Settings). This function is experimental at the moment and only available for TYPO3 9.5 LTS.
 
 
 ### Issues and ToDo'S:
-* Adds an extension setting to make the copyright field required.
+* Adds an extension setting to make the copyright field required. (Solved since Version **2.0.0**)
 * The extension won't display pictures from workspaces in the list-plugin.
 * When upgrading from older versions, you probably have to clear the cache in the "InstallTool" to enable the image sitemap page.
 
