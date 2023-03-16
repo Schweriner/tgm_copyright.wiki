@@ -22,6 +22,8 @@ With this extension, you can add every copyright as a list into your imprint. Si
 
 It'll show the title (or name) of each picture with it's copyright-text and links it to the page where it's used (based on Extbase and Fluid).
 
+If images are used multiple times on different pages you can disable to show each usage inside the Plugin Settings.
+
 ### Configuration for other extensions like "news"
 
 Since version 1.0.0 you can configure the extension to display and link copyright-images in list plugin and the sitemap correctly. **Extension records must be configured under** `plugin.tx_tgmcopyright_main.settings.extensiontables.database_table_name_of_extension_record` (example: tx_news_domain_model_news)
