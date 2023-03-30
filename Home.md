@@ -24,6 +24,9 @@ It'll show the title (or name) of each picture with it's copyright-text and link
 
 If images are used multiple times on different pages you can disable to show each usage inside the Plugin Settings.
 
+**Since 3.2.2:**
+"Display only copyright images of the current page?"-Checkbox allows you to only show pictures with a copyright which are on the same page as the plugin.
+
 ### Configuration for other extensions like "news"
 
 Since version 1.0.0 you can configure the extension to display and link copyright-images in list plugin and the sitemap correctly. **Extension records must be configured under** `plugin.tx_tgmcopyright_main.settings.extensiontables.database_table_name_of_extension_record` (example: tx_news_domain_model_news)
